@@ -19,3 +19,9 @@ pages are static HTML. The petition button reveals a line of text on the page.
 The rule quoted on both pages is the section "En Regional de Ancho Métrico" of Renfe's page
 [Viaja con mascotas](https://www.renfe.com/es/es/viajar/informacion-util/mascotas), read on
 2026-12-02.
+
+## License
+
+The text and markup of the pages are licensed
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The fonts are under the SIL Open Font
+License 1.1. The plate is in the public domain.
